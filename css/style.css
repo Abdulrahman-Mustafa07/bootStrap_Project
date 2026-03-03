@@ -1,0 +1,297 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+ul {
+    list-style: none;
+}
+
+.sec1 {
+    background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url("../images/bg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+nav {
+    padding: 30px 40px;
+    gap: 25em;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+nav a:hover {
+    cursor: pointer;
+}
+
+.sec1 ul {
+    transform: translateY(12px);
+}
+
+.sec1 li a {
+    color: white;
+    font-weight: 500;
+    font-size: 0.95em;
+}
+
+header {
+    transform: translateY(115px);
+}
+
+h1 {
+    font-size: 3em;
+    font-weight: 800;
+}
+
+header p {
+    font-size: 3.3em;
+}
+
+.sp1  {
+    display: inline-block;
+}
+
+@keyframes show {
+    0% {
+        width: 0%;
+    }
+
+    50% {
+        width: 66%;
+    }
+
+    100% {
+        width: 0%;
+    }
+}
+
+.sp1 {
+    height: 9.5vh;
+    overflow: hidden;
+    animation-name: show;
+    animation-duration: 4.5s;
+    animation-iteration-count: infinite;
+}
+
+.fa-brands {
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.35);
+    border-radius: 100vh;
+}
+
+.sec2 {
+    height: 120vh;
+}
+
+.sec2 .content {
+    transform: translateY(20%);
+}
+
+.sec2 img {
+    width: 32%;
+}
+
+.sec2 .text {
+    width: 47%;
+}
+
+.sec2 .text h3 {
+    color: rgb(41, 41, 41);
+    font-weight: 800;
+}
+
+.sec2 .text p {
+    font-size: 0.87em;
+}
+
+.sec2 .content div div div {
+    height: 3.9vh;
+    margin-top: 40px;
+    border-radius: 1vh;
+    box-shadow: inset 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.sec2 .content div div div div {
+    height: 3.9vh;
+    border-radius: 1vh;
+}
+
+.btn {
+    height: 6vh;
+    font-size: 0.8em;
+    transition: all 0.5s ease; 
+}
+
+.btn.btn2:hover {
+    background-color: black;
+    color: white;
+}
+
+.btn.btn1:hover {
+    background-color: white !important;
+    color: black !important;
+    border: 1px solid black;
+}
+
+.sec3, .sec7 {
+    background-color: #F7F7F7;
+    height: 150vh;
+}
+
+.sec3 h1, .sec4 h1, .sec5 h1, .sec7 h1, .sec8 h1 {
+    padding-block: 2em;
+}
+
+.grid {
+    display: grid;
+    grid-template-rows: 45vh 45vh;
+    grid-template-columns: 27% 27% 27%;
+    justify-content: center;
+    grid-gap: 1.75em;
+    width: 100%;
+    font-size: small;
+}
+
+.grid h3 {
+    font-size: 1.4em;
+    font-weight: 900;
+}
+
+.grid > div {
+    border-radius: 1vh;
+    text-align: center;
+}
+
+.sec3 .grid i, .sec8 i {
+    border-radius: 100vh;
+    transition: all 0.5s ease;
+}
+
+.sec3 .grid div:hover i, .sec8 .icons > div:hover i {
+    background-color: black !important;
+    color: white;
+}
+
+.sec3 .grid div {
+    box-shadow: 0 1px 10px rgba(0,0,0,0.15);
+}
+
+.sec4 {
+    height: 165vh;
+}
+
+.sec4 ul {
+    transform: translateX(-12px);
+}
+
+.sec4 .overlay {
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.sec4 .grid > div:hover .overlay {
+    opacity: 0.9;
+}
+
+.sec4 i {
+    border-radius: 100vh;
+    cursor: pointer;
+}
+
+.sec4 i:hover, .sec7 i:hover {
+    background-color: white !important;
+    color: black !important;
+    border: 0.5px solid black;
+}
+
+.sec5 {
+    background-color: #F7F7F7;
+}
+
+.sec5 img {
+    width: 5.8em;
+    border-radius: 50%;
+}
+
+.sec5 .para {
+    font-size: 0.8em;
+    transform: translateY(-13px);
+}
+
+.sec5 div {
+    width: 4%;
+}
+
+.sec5 div div {
+    width: 10px;
+    height: 10px;
+    background-color: rgba(196, 196, 196, 0.849);
+    border-radius: 50%;
+}
+
+.sec6 {
+    height: 55vh;
+}
+
+.sec7 .card {
+    width: 27%;
+    height: 80vh;
+}
+
+.sec7 .card > div {
+    overflow: hidden;
+    height: 77.8%;
+}
+
+.sec7 .card img {
+    transition: all 0.5s ease;
+    height: 100%;
+}
+
+.sec7 .card:hover img {
+    transform: scale(1.18);
+}
+
+.sec7 .card .overlay {
+    transition: all 0.5s ease;
+    height: 40%;
+    width: 55%;
+    opacity: 0;
+    top: 18.7%;
+    left: calc(50% - 55% / 2 - 0.5px);
+}
+
+.sec7 .card:hover .overlay {
+    opacity: 0.95;
+    transform: rotateY(1turn) scaleX(1.815) scaleY(1.94);
+}
+
+.sec7 i {
+    font-size: 0.7em;
+    border-radius: 3vh;
+}
+
+.sec8 {
+    height: 150vh;
+}
+
+input[type = "text"], input[type = "email"], textarea {
+    width: 49.7%;
+    height: 6.5vh;
+    font-size: small;
+    border-radius: 1vh;
+}
+
+input[type = "submit"] {
+    border-radius: 1vh;
+    width: 12%;
+    height: 6vh;
+    font-size: small;
+}
+
+.sec9 {
+    height: 15vh;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: small;
+}
